@@ -1,0 +1,11 @@
+﻿venv*/
+.venv/
+__pycache__/
+*.pyc
+voices/
+*.pkl
+roster.csv
+attendance.csv
+.env
+pretrained_ecapa/
+pretrained_ecapa/
